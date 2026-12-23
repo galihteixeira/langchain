@@ -1,6 +1,6 @@
 ---
 name: langchain
-description: Build LLM applications with LangChain on Windows: chains, agents, retrievers, memory and tool calling workflows.
+description: "Build LLM applications with LangChain on Windows: chains, agents, retrievers, memory and tool calling workflows."
 ---
 
 # LangChain
